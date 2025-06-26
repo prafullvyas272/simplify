@@ -7,10 +7,7 @@
 /storage/*.key
 /vendor
 /bootstrap
-.env
 .env.backup
-.env.production
-.env.local
 .phpunit.result.cache
 Homestead.json
 Homestead.yaml
@@ -19,10 +16,9 @@ npm-debug.log
 yarn-error.log
 /.fleet
 /.idea
-/.vscode
 *:Zone.Identifier
 bootstrap/cache/*.php
 bootstrap/cache/config.php
 bootstrap/cache/config.php
 bootstrap/cache/config.php
-.env.local
+config.bat
